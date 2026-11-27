@@ -6,7 +6,12 @@ Mathematician | Senior Backend/DevOps Engineer | Optimisation Enthusiast
 
 ### About Me
 
-I'm a passionate programmer from Sudan, currently working at JobHunt, specializing in high-performance computing and backend optimizations. I enjoy learning, teaching, writing code, and exploring unique ideas. I'm deeply involved in open-source projects and love sharing knowledge with the global tech community. I blend mathematical thinking with engineering creativity to build scalable, fast, and reliable systems.
+I'm a passionate programmer from Sudan, currently working at JobHunt,
+specializing in high-performance computing and backend optimizations. I enjoy
+learning, teaching, writing code, and exploring unique ideas. I'm deeply
+involved in open-source projects and love sharing knowledge with the global tech
+community. I blend mathematical thinking with engineering creativity to build
+scalable, fast, and reliable systems.
 
 ### Skills & Technologies
 
@@ -46,8 +51,9 @@ Linux | Git | GitHub | CI/CD | Nginx
 
 ### Let's Connect
 
-- Blog and projects: [zikkas.dev](https://zikkas.dev)
-- Open to collaborations, discussions, and challenges in backend or high-performance.
+- Blog: [zikkas.dev](https://zikkas.dev)
+- Open to collaborations, discussions, and challenges in backend or
+  high-performance.
 
 ![Random Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=catppuccin_mocha)
 
